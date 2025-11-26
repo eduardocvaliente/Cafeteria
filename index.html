@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="./img/logo.png" type="image">
+    <title>Cafena Cafeteria</title>
+</head>
+
+<body>
+    <div class="caixa-video">
+        <video src="./videos/video1.mp4" loop muted autoplay></video>
+        <div class="mascara"></div>
+    </div>
+
+    <header>
+        <section>
+            <a href="#">
+                <img src="./img/logo.png" alt="Logo-cafeteria">
+            </a>
+
+            <nav>
+                <a href="#home">Home</a>
+                <a href="#sobre">Sobre</a>
+                <a href="#" onclick="mostrarModal()">Endereço</a>
+            </nav>
+        </section>
+    </header>
+
+
+    <section class="caixa-principal" id="home">
+        <div>
+            <h3>O melhor café da região</h3>
+            <p>Um lugar aconchegante para saborear cafés especiais, doces caseiros e momentos que aquecem o dia.</p>
+            <a class="botao-link">Pague o seu agora</a>
+        </div>
+    </section>
+
+    <section class="caixa-sobre">
+        <h2 id="sobre" class="titulo"><span>Sobre</span> nós</h2>
+        <div class="sobre-container">
+            <div class="sobre-imagem">
+                <img src="./img/about-img.jpg" alt="sobre-nos">
+            </div>
+            <div class="sobre-texto">
+                <h3>O que faz nosso café especial</h3>
+                <p>Aqui, cada xícara é preparada com grãos selecionados e muito carinho.<br>Nosso espaço foi pensado para
+                    oferecer conforto, aroma e sabores únicos, perfeitos para quem busca uma pausa na rotina ou um
+                    cantinho para trabalhar, estudar ou conversar.</p>
+                <p>Além dos cafés especiais, também oferecemos bebidas quentes e geladas, salgados, doces caseiros e
+                    opções fresquinhas para todos os gostos.<br> Venha conhecer, sentir o clima acolhedor e descobrir o
+                    prazer de um café bem feito.</p>
+                <a class="botao-link">Saiba mais</a>
+            </div>
+
+        </div>
+    </section>
+
+    <div class="modal">
+        <h3 class="titulo"><span>Nosso</span> Endereço</h3>
+
+        <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d239208.14027378152!2d-54.94739798662033!3d-20.480499846169423!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9486e6726b2b9f27%3A0xf5a8469ebc84d2c1!2sCampo%20Grande%2C%20MS!5e0!3m2!1spt-BR!2sbr!4v1764117312800!5m2!1spt-BR!2sbr"
+            width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+
+    <div class="mascara-modal" onclick="esconderModal()"></div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
